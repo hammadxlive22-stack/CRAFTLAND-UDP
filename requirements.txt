@@ -1,2 +1,8 @@
-Flask>=3.0.0
-requests>=2.31.0
+httpx
+google-play-scraper
+pycryptodome
+protobuf-decoder
+protobuf
+requests
+aiohttp
+urllib3
